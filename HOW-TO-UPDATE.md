@@ -165,7 +165,7 @@ metric:
   value: '1,240 units'
   note: time-based test split
 tags: [Python, Pandas, scikit-learn]
-repo: https://github.com/ePaddyy/Retail_Sales_Forecasting
+repo: https://github.com/paddyc137/Retail_Sales_Forecasting
 approach: What you did, step by step, in two or three sentences.
 impact: Why this matters / who would use it.
 ---
@@ -324,7 +324,7 @@ Your site goes live automatically whenever changes reach the `main` branch on Gi
 3. In the VS Code terminal (inside `epaddyy.github.io`), run:
 
    ```
-   git remote add origin https://github.com/ePaddyy/epaddyy.github.io.git
+   git remote add origin https://github.com/paddyc137/epaddyy.github.io.git
    git push --force -u origin main
    ```
 
@@ -358,7 +358,7 @@ Your Blinkit files are in `Documents\DATA SCIENCE\DATA ANALYST\PROJECTS\BLINKIT 
 6. Open `src/content/projects/blinkit-grocery.md` and add a line in the settings:
 
    ```yaml
-   repo: https://github.com/ePaddyy/Blinkit-Grocery-Sales-Analysis
+   repo: https://github.com/paddyc137/Blinkit-Grocery-Sales-Analysis
    ```
 7. Save, then commit and push ([section 5](#every-time-after-that-using-vs-code-no-commands)).
 

@@ -11,7 +11,7 @@ metric:
   value: '0.82'
   note: Held-out test set; log-price scale
 tags: [Python, NumPy, Pandas, Ridge Regression, Streamlit, pytest]
-repo: https://github.com/ePaddyy/car-price-predictor
+repo: https://github.com/paddyc137/car-price-predictor
 approach: Performed exploratory data analysis and feature engineering on vehicle specifications. Applied a logarithmic transformation to MSRP, implemented Ridge Regression using NumPy's closed-form solution, and tuned regularisation using a validation set. Separated model training, inference and presentation into independent modules, saved model parameters and categorical options as JSON, and built a Streamlit application with automated prediction tests.
 impact: Provides an interactive way to estimate vehicle prices from their specifications while demonstrating mathematical implementation of regularised regression, model persistence, modular application design and deployment.
 caseStudy:

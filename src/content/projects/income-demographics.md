@@ -5,7 +5,7 @@ category: analytics
 icon: gauge
 order: 8
 tags: [Python, Pandas, Seaborn, Matplotlib]
-repo: https://github.com/ePaddyy/Data_Analysis_Income
+repo: https://github.com/paddyc137/Data_Analysis_Income
 approach: Analysed income distribution across demographic and work variables with Pandas, using Seaborn and Matplotlib visualisations to surface patterns in earnings.
 impact: Translates a large demographic dataset into clear, visual findings about who earns more, and why.
 ---

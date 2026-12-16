@@ -20,8 +20,8 @@ export const site = {
   socials: [
     {
       label: 'GitHub',
-      handle: 'github.com/ePaddyy',
-      href: 'https://github.com/ePaddyy',
+      handle: 'github.com/paddyc137',
+      href: 'https://github.com/paddyc137',
       icon: 'github',
     },
     {

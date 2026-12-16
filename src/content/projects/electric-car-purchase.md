@@ -12,7 +12,7 @@ metric:
   value: '0.9344'
   note: Validation ROC-AUC
 tags: [Python, LightGBM, scikit-learn, Pandas, Flask, Joblib, pytest, Docker, Render]
-repo: https://github.com/ePaddyy/electric-car-purchase-prediction
+repo: https://github.com/paddyc137/electric-car-purchase-prediction
 approach: Performed exploratory data analysis, data cleaning and feature engineering on customer demographic, financial and lifestyle attributes. Compared Logistic Regression, Decision Tree, Random Forest, Extra Trees, XGBoost, LightGBM and CatBoost using ROC-AUC. Selected LightGBM, configured a classification threshold of 0.27 and serialized the model using Joblib. Developed a Flask REST API with input validation, automated testing and Docker containerisation, then deployed the application to Render.
 impact: Demonstrates how machine learning can be used to understand electric vehicle adoption patterns and estimate purchase likelihood while providing a deployable prediction service.
 caseStudy:

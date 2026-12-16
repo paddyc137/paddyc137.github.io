@@ -11,7 +11,7 @@ metric:
   value: '0.8332'
   note: Held-out test set
 tags: [Python, XGBoost, scikit-learn, Pandas, SHAP, Flask, pytest, Docker]
-repo: https://github.com/ePaddyy/credit-risk-score-prediction
+repo: https://github.com/paddyc137/credit-risk-score-prediction
 approach: Cleaned and preprocessed credit applicant data, handled missing and invalid financial values, compared multiple classification algorithms and selected XGBoost. Evaluated the model using ROC-AUC and other classification metrics, selected a decision threshold using validation data, and integrated SHAP for model explainability. Serialized the trained model and developed a Flask API with automated tests and Docker containerisation.
 impact: Demonstrates how predictive modelling and explainable AI can support credit risk assessment by estimating default probabilities and providing insight into the factors influencing model predictions.
 caseStudy:

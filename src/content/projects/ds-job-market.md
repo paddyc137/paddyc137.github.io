@@ -8,7 +8,7 @@ metric:
   name: Junior–senior pay gap
   value: 35%
 tags: [Excel, Pivot tables, Power BI]
-repo: https://github.com/ePaddyy/DS-Jobs-Excel
+repo: https://github.com/paddyc137/DS-Jobs-Excel
 approach: Handled duplicates and missing values with filters and pivot tables, benchmarked salaries with VLOOKUP, IF and AVERAGEIFS, and summarised the results in an interactive dashboard.
 impact: Identifies Excel, SQL and Python as the top three requested skills, which is practical guidance for job-seekers and hiring teams.
 ---

@@ -11,7 +11,7 @@ metric:
   value: '0.858'
   note: Held-out 20% test set
 tags: [Python, scikit-learn, Pandas, Logistic Regression, Flask, Docker]
-repo: https://github.com/ePaddyy/customer-churn-prediction
+repo: https://github.com/paddyc137/customer-churn-prediction
 approach: Cleaned and transformed 7,043 telecommunications customer records, handled missing values, normalised categorical variables and converted customer attributes into numerical features using DictVectorizer. Trained a Logistic Regression classifier, evaluated it using five-fold cross-validation and a held-out test set, then serialized the model and vectorizer for Flask API inference.
 impact: Demonstrates how customer data and predictive modelling can help telecommunications businesses identify customers at risk of leaving and support data-driven customer retention strategies.
 caseStudy:
